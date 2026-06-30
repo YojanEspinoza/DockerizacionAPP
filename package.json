@@ -1,0 +1,19 @@
+{
+  "name": "dominos_pizza_v1_nodejs",
+  "version": "1.0.0",
+  "description": "web service to practice",
+  "license": "ISC",
+  "author": "Víctor Mtz",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run dev",
+    "dev": "nodemon run src/index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
